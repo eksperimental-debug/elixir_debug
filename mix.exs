@@ -5,7 +5,7 @@ defmodule ElixirDebug.MixProject do
     [
       app: :elixir_debug,
       version: "0.1.0",
-      elixir: "~> 1.13-dev",
+      elixir: "~> 1.18",
       start_permanent: Mix.env() == :prod,
       deps: deps()
     ]
@@ -17,6 +17,8 @@ defmodule ElixirDebug.MixProject do
       extra_applications: [:logger]
     ]
   end
+
+  42
 
   # Run "mix help deps" to learn about dependencies.
   defp deps do
