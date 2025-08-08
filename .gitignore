@@ -24,3 +24,5 @@ elixir_debug-*.tar
 
 # Temporary files, for example, from tests.
 /tmp/
+
+.tool-versions
